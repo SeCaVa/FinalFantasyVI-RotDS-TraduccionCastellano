@@ -13,9 +13,9 @@ Traducción no oficial al castellano (España) de **Return of the Dark Sorcerer 
 2. Aplica el parche [`FFVI_RotDS_ES.bps`](https://github.com/SeCaVa/FinalFantasyVI-RotDS-TraduccionCastellano/releases/latest)
    con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o con Floating IPS (Flips). No hace falta parchear
    antes el hack en inglés: ya lo incluye.
-3. El resultado es una ROM de 8 MB (ExHiROM) con **CRC32 `B7B0DD87`**. Juega con snes9x o bsnes actuales.
+3. El resultado es una ROM de 8 MB (ExHiROM) con **CRC32 `33F652D2`**. Juega con snes9x o bsnes actuales.
 
-Versión actual: **v0.82**. SHA-256 del parche: `5bbd75843cef810d2243fe185204388444f6d8c1174d4e921cf859291b60944b`.
+Versión actual: **v0.83**. SHA-256 del parche: `f2edf79213ec855f1feee7a626f2c926c2c93be2546bd5bfb4899197b1e5de39`.
 
 ## Créditos
 
